@@ -1,0 +1,21 @@
+{
+  "source": "https://sketchfab.com/3d-models/mapontes-animated-worker-rigged-character-41dd5a856d454c8aa5834541971cb87e",
+  "author": "Marcelo-Apontes",
+  "license": "CC-BY-4.0",
+  "sourceHeight": 0.9777011251062646,
+  "scale": 1.8205972707728397,
+  "triangles": 9409,
+  "bones": 65,
+  "modifications": [
+    "Rest pose export for existing procedural gestures",
+    "Normalized height to 1.78 m",
+    "Embedded textures extracted",
+    "Source animation archive preserved; combat/death animations not used"
+  ],
+  "files": {
+    "Worker.fbx": "e2eb3af89e6d481dd9ff4435fd83771ff03db9efba64c3f9e1f43502dcbae238",
+    "Worker_BaseColor.png": "dce92ef64ad53c2fc59f919340db7e3534d6729ca839f125fc9d8b4c363d5ccf",
+    "Worker_MetalRough.png": "9699fba058da66ea34fcaabdde693a90cfb4122236dcfeef43b094f21cd43947",
+    "Worker_Normal.png": "946b01c6ede0fa63ad0c10019764743bc5cb3c30c5d8d331b97ddeb3042ed051"
+  }
+}
