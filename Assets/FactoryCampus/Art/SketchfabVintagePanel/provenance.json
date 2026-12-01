@@ -1,0 +1,43 @@
+{
+  "title": "Vintage Industrial Control Panels",
+  "author": "Mad_Lobster_Workshop",
+  "source": "https://sketchfab.com/3d-models/vintage-industrial-control-panels-fa873b30cd174dbb9f77ada367ae1780",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "modifications": "Selected panel A, normalized to 1.2 m height, exported FBX and extracted 1K textures; Unity URP material conversion. Packed glTF blue metallic and inverse green roughness into Unity red metallic and alpha smoothness.",
+  "originalSha256": "0853f4bbdbe45620619c2ee00bf2683678b930dc384cbdd781eed26421e8bf19",
+  "triangles": 11084,
+  "originalBlenderBounds": {
+    "min": [
+      -1.0737636089324951,
+      -0.19410131871700287,
+      -0.14736191928386688
+    ],
+    "max": [
+      -0.7687768936157227,
+      0.00033687319955788553,
+      0.14919649064540863
+    ]
+  },
+  "materials": {
+    "Vintage_Industrial_Control_Panel_Standard": {
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "base": "Textures/Image_0.png",
+      "normal": "Textures/Image_2.png",
+      "metallic": "Textures/Image_1.png",
+      "roughness": "Textures/Image_1.png"
+    }
+  },
+  "files": {
+    "VintagePanel_A.fbx": "bf40de1209a59794d8d01c24be825918e4259a2fca2488bd3ff2918a432182a2",
+    "Textures\\Image_0.png": "ea6495ec88887b31483dd3452cb7eb161628289cb0f21b8bf194d9a3b2e16a02",
+    "Textures\\Image_1.png": "9b316ef91826b2e8a43b5606d90676ee837ee229f0b634517c105195c500012e",
+    "Textures\\Image_2.png": "01af00847e00538cf414591c8b8c20b1b8f71a78536287bedd762bbccf99bea5",
+    "Textures/MetallicSmoothness.png": "7f3f0a82ac21e553248caf3ffafec5866ff28c117560474fb9e28f601496090a"
+  }
+}
