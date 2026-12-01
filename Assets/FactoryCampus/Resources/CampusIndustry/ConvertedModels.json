@@ -1,0 +1,39 @@
+{
+  "models": [
+    {
+      "name": "Conveyor",
+      "source": "Conveyor",
+      "triangles": 892
+    },
+    {
+      "name": "Press",
+      "source": "Press",
+      "triangles": 25230
+    },
+    {
+      "name": "Compressor",
+      "source": "Compressor",
+      "triangles": 18212
+    },
+    {
+      "name": "Gauge",
+      "source": "Gauge",
+      "triangles": 7914
+    },
+    {
+      "name": "Wrench",
+      "source": "Wrench",
+      "triangles": 3400
+    },
+    {
+      "name": "Meter",
+      "source": "Meter",
+      "triangles": 3628
+    },
+    {
+      "name": "Padlock",
+      "source": "Padlock",
+      "triangles": 3322
+    }
+  ]
+}
