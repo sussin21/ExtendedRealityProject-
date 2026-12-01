@@ -1,0 +1,4 @@
+"Vintage Industrial Control Panels" by Mad_Lobster_Workshop
+https://sketchfab.com/3d-models/vintage-industrial-control-panels-fa873b30cd174dbb9f77ada367ae1780
+Licensed under Creative Commons Attribution 4.0: https://creativecommons.org/licenses/by/4.0/
+Selected panel A, normalized to 1.2 m height, exported FBX and extracted 1K textures; Unity URP material conversion.
