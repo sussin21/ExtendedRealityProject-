@@ -1,0 +1,46 @@
+# Unity-generated files and downloaded package cache
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Bb]uild/
+/[Bb]uilds/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/[Pp]ackages/*
+!/[Pp]ackages/manifest.json
+!/[Pp]ackages/packages-lock.json
+
+# Local IDE settings and generated project files
+/.vs/
+/.vscode/
+/.idea/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.mdb
+*.opendb
+*.VC.db
+.DS_Store
+Thumbs.db
+
+# Working sources, screenshots, and scene backups kept locally
+/ArtSources/
+/CampusPreviews/
+/Membre2_Equipements_Securite/
+/Assets/_Recovery/
+/Assets/_Recovery.meta
+
+# Raw Mixamo downloads are restored locally. Track .meta files to preserve GUIDs.
+/Assets/FactoryCampus/Art/Mixamo/Standing Idle.fbx
+/Assets/FactoryCampus/Art/Mixamo/Walking.fbx
+/Assets/FactoryCampus/Art/Mixamo/Opening Door Inwards.fbx
+/Assets/FactoryCampus/Art/Mixamo/Reaching Down.fbx
+/Assets/FactoryCampus/Art/Mixamo/Reaching Out.fbx
+/Assets/FactoryCampus/Art/Mixamo/Standing Idle To Crouch.fbx
